@@ -16,6 +16,8 @@
                 inicio (HH:MM) y fin (HH:MM)
    - resumen:   resumen breve
    - url:       página de la formación
+   - imagen:    (opcional) cartel; se ve en el calendario
+   - imagen_alt: (opcional) descripción del cartel
 
    Al añadir una formación, actualiza también:
    la lista "Próximas formaciones" de calendario.html,
@@ -49,6 +51,8 @@ window.FORMACIONES = [
       { dia: "2026-12-16", inicio: "20:30", fin: "21:30" }
     ],
     resumen: "Qué propósitos eliges y qué sentido quieres darle al año desde el principio. Abierta y gratuita.",
-    url: "formaciones/masterclass-objetivos-2027.html"
+    url: "formaciones/masterclass-objetivos-2027.html",
+    imagen: "img/masterclass-objetivos-2027-750.jpg",
+    imagen_alt: "Cartel de la masterclass gratuita «Objetivos 2027»: miércoles 16 de diciembre, de 20:30 a 21:30, por Zoom, 60 minutos. Reserva de plazas por WhatsApp y plantilla de regalo."
   }
 ];

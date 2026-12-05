@@ -1331,6 +1331,14 @@ body.chat-open .to-top { opacity: 0; visibility: hidden; }
 }
 .cal__ev-time { font-size: 0.78rem; color: var(--ink-soft); }
 
+/* Cartel de la formación dentro del día del calendario */
+.cal__ev-img { display: block; width: 100%; max-width: 7rem; height: auto; margin-top: 0.2rem; border-radius: 4px; }
+.cal__panel-img { display: block; width: 100%; max-width: 16rem; height: auto; margin: 0.4rem 0 1rem; border-radius: 6px; }
+/* Cartel en «Próximas formaciones» */
+.agenda__poster { display: block; width: 100%; max-width: 16rem; margin-top: 1rem; }
+.agenda__poster img { display: block; width: 100%; height: auto; border-radius: 6px; transition: opacity .2s; }
+.agenda__poster:hover img { opacity: 0.9; }
+
 /* Móvil: botón por día con punto y panel desplegable */
 .cal__btn { display: none; }
 .cal__panel-row { display: none; }
@@ -1407,6 +1415,9 @@ body.chat-open .to-top { opacity: 0; visibility: hidden; }
 .legal-page .formacion__dates li { margin: 0; padding: 0.8rem 0; border-bottom: 1px solid var(--line); color: var(--ink); }
 .legal-page .formacion__dates li[hidden] { display: none; }
 .legal-page .formacion__dates-note { font-size: 0.85rem; color: var(--muted); margin-bottom: 2rem; }
+.formacion__poster { display: block; width: 100%; max-width: 26rem; margin: 0 0 2.4rem; }
+.formacion__poster img { display: block; width: 100%; height: auto; border-radius: 8px; transition: opacity .2s; }
+.formacion__poster:hover img { opacity: 0.9; }
 .legal-page .formacion__speaker {
   margin-top: 3rem;
   padding-top: 1.2rem;

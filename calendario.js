@@ -100,11 +100,25 @@
     return n;
   }
 
+  /* Cartel de la formación (si tiene) */
+  function cartel(f, clase) {
+    var img = document.createElement("img");
+    img.className = clase;
+    img.src = f.imagen;
+    img.alt = f.imagen_alt || "";
+    img.width = 600;
+    img.height = 750;
+    img.loading = "lazy";
+    img.decoding = "async";
+    return img;
+  }
+
   function evento(x) {
     var ev = el("span", "cal__ev");
     ev.appendChild(etiquetas(x.f));
     ev.appendChild(el("span", "cal__ev-title", x.f.titulo));
     ev.appendChild(el("span", "cal__ev-time", x.fecha.inicio));
+    if (x.f.imagen) ev.appendChild(cartel(x.f, "cal__ev-img"));
     return ev;
   }
 
@@ -136,6 +150,7 @@
       item.appendChild(etiquetas(x.f));
       item.appendChild(el("p", "cal__panel-title", x.f.titulo));
       item.appendChild(el("p", "cal__panel-time", "De " + x.fecha.inicio + " a " + x.fecha.fin + " (hora peninsular)"));
+      if (x.f.imagen) item.appendChild(cartel(x.f, "cal__panel-img"));
       var enlace = el("a", "btn btn--primary btn--sm", "Ver formación");
       enlace.href = x.f.url;
       enlace.setAttribute("aria-label", "Ver formación: " + x.f.titulo);
