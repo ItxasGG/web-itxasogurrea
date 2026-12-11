@@ -63,8 +63,13 @@
   <!-- BLOG:INICIO (lo genera blog/build.py, no editar a mano) -->
   <url>
     <loc>https://www.itxasogurrea.com/blog</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.itxasogurrea.com/blog/simplificar-la-vida</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.itxasogurrea.com/blog/objetivos-para-el-2027</loc>
