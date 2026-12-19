@@ -5,8 +5,8 @@
 
    Rendimiento: el programa de Pickaxe es muy pesado (unos 3 MB),
    así que no se descarga al abrir la página. Se carga la primera vez
-   que la persona interactúa (mueve el ratón, toca, desplaza o pulsa
-   una tecla) o pulsa la etiqueta «Pregunta al Coach», que se ve desde
+   que la persona interactúa (mueve el ratón, toca la pantalla, usa la
+   rueda o pulsa una tecla) o pulsa la etiqueta «Pregunta al Coach», que se ve desde
    el principio.
    ========================================================= */
 
@@ -14,7 +14,9 @@
   const PICKAXE_ID = "deployment-eb1996a7-986f-4179-8712-5ac2fcd917f5";
   const PICKAXE_SCRIPT = "https://studio.pickaxe.co/api/embed/bundle.js";
   const PICKAXE_BUTTON = ".pickaxe-embed > button";
-  const INTERACCIONES = ["pointermove", "pointerdown", "touchstart", "scroll", "keydown", "wheel"];
+  // Sin "scroll": al abrir un enlace con «#» (por ejemplo /#sobre-mi) el navegador baja solo
+  // hasta esa sección, y eso no es una interacción de la persona.
+  const INTERACCIONES = ["pointermove", "pointerdown", "touchstart", "keydown", "wheel"];
 
   function init() {
     if (document.getElementById(PICKAXE_ID)) return;
