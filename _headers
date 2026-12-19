@@ -1,0 +1,21 @@
+# Itxaso Gurrea · _headers (Cloudflare Pages)
+# Cuánto tiempo guarda el navegador cada tipo de archivo.
+# Las páginas (.html) no se tocan: se comprueban siempre, así los cambios se ven al momento.
+
+# Fuentes: no cambian nunca → 1 año
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Estilos y scripts: las páginas los piden con «?v=fecha», que cambia en cada
+# actualización, así que se pueden guardar 1 año sin riesgo de ver una versión vieja
+/*.css
+  Cache-Control: public, max-age=31536000, immutable
+/*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+# Imágenes: 30 días (si se sustituye una imagen con el mismo nombre,
+# conviene cambiarle el nombre para que se vea enseguida)
+/img/*
+  Cache-Control: public, max-age=2592000
+/blog/images/*
+  Cache-Control: public, max-age=2592000
