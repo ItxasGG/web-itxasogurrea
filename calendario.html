@@ -20,7 +20,7 @@
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" href="img/logo.svg?v=20261125a">
-  <link rel="stylesheet" href="style.css?v=20261219c">
+  <link rel="stylesheet" href="style.css?v=20261219d">
 </head>
 <body>
 
@@ -68,6 +68,10 @@
           <tbody id="cal-cuerpo"></tbody>
         </table>
       </section>
+      <!-- Los scripts del calendario van justo aquí (y no al final) para que el calendario
+           se dibuje antes de que aparezca lo de abajo: así la página no da saltos al cargar. -->
+      <script src="data/formaciones.js?v=20261219a"></script>
+      <script src="calendario.js?v=20261219a"></script>
 
       <!-- ===== Próximas formaciones: lista escrita a mano, en orden cronológico.
            Al añadir una formación, añade aquí un <li> por fecha (data-fin = día y hora de fin).
@@ -76,33 +80,6 @@
         <h2 id="proximas-titulo">Próximas formaciones</h2>
         <p class="cal__note">Horario en hora peninsular española.</p>
         <ol class="agenda__list" data-proximas="agenda-vacia">
-          <li class="agenda__item" data-fin="2026-11-16T12:30">
-            <p class="agenda__date"><time datetime="2026-11-16T11:00+01:00">Lunes 16 de noviembre de 2026</time><span>De 11:00 a 12:30</span></p>
-            <div class="agenda__body">
-              <p class="cal-tags"><span class="cal-tag cal-tag--seminario">Seminario</span> <span class="cal-tag cal-tag--miembros">Solo miembros</span></p>
-              <h3 class="agenda__title">Seminario Círculo PRO</h3>
-              <p class="agenda__meta">Acceso: exclusivo para miembros de Círculo PRO · Online · 90 minutos</p>
-            </div>
-            <a class="agenda__link" href="formaciones/seminario-circulo-pro.html">Ver formación<span class="sr-only">: Seminario Círculo PRO, 16 de noviembre</span></a>
-          </li>
-          <li class="agenda__item" data-fin="2026-11-23T12:30">
-            <p class="agenda__date"><time datetime="2026-11-23T11:00+01:00">Lunes 23 de noviembre de 2026</time><span>De 11:00 a 12:30</span></p>
-            <div class="agenda__body">
-              <p class="cal-tags"><span class="cal-tag cal-tag--seminario">Seminario</span> <span class="cal-tag cal-tag--miembros">Solo miembros</span></p>
-              <h3 class="agenda__title">Seminario Círculo PRO</h3>
-              <p class="agenda__meta">Acceso: exclusivo para miembros de Círculo PRO · Online · 90 minutos</p>
-            </div>
-            <a class="agenda__link" href="formaciones/seminario-circulo-pro.html">Ver formación<span class="sr-only">: Seminario Círculo PRO, 23 de noviembre</span></a>
-          </li>
-          <li class="agenda__item" data-fin="2026-12-14T12:30">
-            <p class="agenda__date"><time datetime="2026-12-14T11:00+01:00">Lunes 14 de diciembre de 2026</time><span>De 11:00 a 12:30</span></p>
-            <div class="agenda__body">
-              <p class="cal-tags"><span class="cal-tag cal-tag--seminario">Seminario</span> <span class="cal-tag cal-tag--miembros">Solo miembros</span></p>
-              <h3 class="agenda__title">Seminario Círculo PRO</h3>
-              <p class="agenda__meta">Acceso: exclusivo para miembros de Círculo PRO · Online · 90 minutos</p>
-            </div>
-            <a class="agenda__link" href="formaciones/seminario-circulo-pro.html">Ver formación<span class="sr-only">: Seminario Círculo PRO, 14 de diciembre</span></a>
-          </li>
           <li class="agenda__item" data-fin="2026-12-16T21:30">
             <p class="agenda__date"><time datetime="2026-12-16T20:30+01:00">Miércoles 16 de diciembre de 2026</time><span>De 20:30 a 21:30</span></p>
             <div class="agenda__body">
@@ -168,8 +145,6 @@
     </div>
   </footer>
 
-  <script src="data/formaciones.js?v=20261205a"></script>
-  <script src="calendario.js?v=20261205a"></script>
   <script src="newsletter-config.js?v=20261125a" defer></script>
   <script src="newsletter.js?v=20261125a" defer></script>
   <script src="chat.js?v=20261219a" defer></script>

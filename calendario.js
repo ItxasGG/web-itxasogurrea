@@ -37,19 +37,28 @@
     return n;
   }
 
-  /* ---------- 1. Ocultar fechas pasadas ---------- */
+  /* ---------- 1. Ocultar fechas pasadas ----------
+     Este script se carga antes de la lista «Próximas formaciones» (para que el
+     calendario no haga saltar la página), así que la lista se revisa cuando ya existe. */
   var ahora = ahoraMadrid();
-  document.querySelectorAll("[data-fin]").forEach(function (item) {
-    if (item.getAttribute("data-fin") < ahora) item.hidden = true;
-  });
-  document.querySelectorAll("[data-proximas]").forEach(function (lista) {
-    var visibles = lista.querySelectorAll("[data-fin]:not([hidden])").length;
-    var vacio = document.getElementById(lista.getAttribute("data-proximas"));
-    if (!visibles) {
-      lista.hidden = true;
-      if (vacio) vacio.hidden = false;
-    }
-  });
+  function ocultarPasadas() {
+    document.querySelectorAll("[data-fin]").forEach(function (item) {
+      if (item.getAttribute("data-fin") < ahora) item.hidden = true;
+    });
+    document.querySelectorAll("[data-proximas]").forEach(function (lista) {
+      var visibles = lista.querySelectorAll("[data-fin]:not([hidden])").length;
+      var vacio = document.getElementById(lista.getAttribute("data-proximas"));
+      if (!visibles) {
+        lista.hidden = true;
+        if (vacio) vacio.hidden = false;
+      }
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", ocultarPasadas);
+  } else {
+    ocultarPasadas();
+  }
 
   /* ---------- 2. Calendario ---------- */
   var cal = document.getElementById("calendario");
