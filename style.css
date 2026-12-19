@@ -426,7 +426,7 @@ strong { font-weight: 600; color: var(--ink); }
 .card--featured .card__title,
 .card--featured .card__link { color: var(--white); border-color: var(--white); }
 .card--featured .card__num,
-.card--featured .card__subtitle { color: rgba(255, 255, 255, 0.78) !important; }
+.card--featured .card__subtitle { color: rgba(255, 255, 255, 0.92) !important; }
 .card--featured p:not(.card__subtitle) { color: rgba(255, 255, 255, 0.92); }
 .card--featured .card__link:hover { color: var(--brand-hover); border-color: var(--brand-hover); }
 
