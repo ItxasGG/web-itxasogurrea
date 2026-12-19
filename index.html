@@ -183,11 +183,10 @@
   ]
 }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" href="img/logo.svg?v=20261125a">
-  <link rel="stylesheet" href="style.css?v=20261219a">
+  <link rel="stylesheet" href="style.css?v=20261219b">
 </head>
 <body>
 
@@ -290,7 +289,7 @@
 
         <div class="hero__visual">
           <div class="hero__photo">
-            <img src="img/itxaso-v2.jpg" alt="Itxaso Gurrea, senior coach ejecutiva y de vida" width="1747" height="900" fetchpriority="high">
+            <img src="img/itxaso-hero-720.webp" srcset="img/itxaso-hero-480.webp 480w, img/itxaso-hero-720.webp 720w" sizes="(max-width: 1024px) 100vw, 520px" alt="Itxaso Gurrea, senior coach ejecutiva y de vida" width="720" height="900" fetchpriority="high">
           </div>
           <div class="hero__badge">
             <strong>+30</strong>
@@ -456,7 +455,7 @@
         <div class="split split--about about-block">
           <div class="about__visual reveal">
             <div class="about__photo">
-              <img src="img/itxaso-retrato.jpg" alt="Retrato de Itxaso Gurrea" width="760" height="1140" loading="lazy">
+              <img src="img/itxaso-retrato-760.webp" srcset="img/itxaso-retrato-480.webp 480w, img/itxaso-retrato-760.webp 760w" sizes="(max-width: 1024px) 100vw, 50vw" alt="Retrato de Itxaso Gurrea" width="760" height="1140" loading="lazy">
             </div>
           </div>
           <div class="reveal">
@@ -624,13 +623,13 @@
         <div class="book-covers reveal">
           <figure class="book-cover">
             <a href="img/libro-me-lo-merezco-portada-grande.jpg" class="book-cover__link" data-lightbox aria-label="Ampliar la portada">
-              <img src="img/libro-me-lo-merezco-portada.jpg" alt="Portada del libro Me lo merezco. Coge el timón de tu vida, de Itxaso Gurrea" width="666" height="1000" loading="lazy">
+              <img src="img/libro-me-lo-merezco-portada-666.webp" srcset="img/libro-me-lo-merezco-portada-400.webp 400w, img/libro-me-lo-merezco-portada-666.webp 666w" sizes="(max-width: 1024px) 50vw, 25vw" alt="Portada del libro Me lo merezco. Coge el timón de tu vida, de Itxaso Gurrea" width="666" height="1000" loading="lazy">
             </a>
             <figcaption>Portada</figcaption>
           </figure>
           <figure class="book-cover">
             <a href="img/libro-me-lo-merezco-contraportada-grande.jpg" class="book-cover__link" data-lightbox aria-label="Ampliar la contraportada para leerla">
-              <img src="img/libro-me-lo-merezco-contraportada.jpg" alt="Contraportada del libro Me lo merezco, con la sinopsis y una breve biografía de Itxaso Gurrea" width="666" height="1000" loading="lazy">
+              <img src="img/libro-me-lo-merezco-contraportada-666.webp" srcset="img/libro-me-lo-merezco-contraportada-400.webp 400w, img/libro-me-lo-merezco-contraportada-666.webp 666w" sizes="(max-width: 1024px) 50vw, 25vw" alt="Contraportada del libro Me lo merezco, con la sinopsis y una breve biografía de Itxaso Gurrea" width="666" height="1000" loading="lazy">
             </a>
             <figcaption>Pulsa para ampliar</figcaption>
           </figure>

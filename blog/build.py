@@ -492,9 +492,8 @@ def cabeza(r, v, titulo, descripcion, canonica, og_tipo, og_imagen, og_alt, extr
   <meta property="og:image" content="{oi}">
   <meta property="og:image:alt" content="{oa}">
 {extra}  <meta name="twitter:card" content="summary_large_image">
-{ld}  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
+{ld}  <link rel="preload" href="{r}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{r}fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" type="image/svg+xml" href="{r}img/logo.svg?v={v}">
   <link rel="stylesheet" href="{r}style.css?v={v}">
 </head>
